@@ -1,12 +1,14 @@
 <!doctype html><html lang="en"><head><script id="travelThemeInit">/* Run in <head> before styles to restore the user's explicit choice. */
-(()=>{
- 'use strict';
- if(window.TravelPlannerThemeInit)return;
- const key='travel-planner-theme:v1';
- let value='light';
- try{if(window.localStorage.getItem(key)==='dark')value='dark'}catch{}
- document.documentElement.dataset.theme=value;
- window.TravelPlannerThemeInit={key,value};
+(() => {
+  'use strict';
+  if (window.TravelPlannerThemeInit) return;
+  const key = 'travel-planner-theme:v1';
+  let value = 'light';
+  try {
+    if (window.localStorage.getItem(key) === 'dark') value = 'dark';
+  } catch {}
+  document.documentElement.dataset.theme = value;
+  window.TravelPlannerThemeInit = { key, value };
 })();
 </script><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=travel_planner.html"><title>Travel Planner</title><style id="travelThemeStyles">/* Shared theme layer, embedded after the existing styles. Light remains the default.
    Photos, raster tiles, provider iframes and geographic SVGs retain source colors. */

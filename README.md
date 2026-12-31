@@ -18,4 +18,4 @@ Download before travelling and keep large downloads foregrounded. On iOS, comple
 
 ## Maintenance
 
-Render the empty shell with the private source skill scripts/app_release.py and validate it with scripts/app_release_test.py plus overview, inline HTML and browser-sync checks. Publish only the reviewed reviewed runtime files and this README. Preserve private/public boundaries and verify Pages after release.
+Render the empty shell with the private source skill scripts/app_release.py and validate it with scripts/app_release_test.py plus overview, inline HTML and browser-sync checks. Publish only the reviewed runtime files and this README. Preserve private/public boundaries and verify Pages after release.
